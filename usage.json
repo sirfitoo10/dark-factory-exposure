@@ -1,0 +1,59 @@
+{
+  "team": "alfitoms",
+  "track": "exposure",
+  "provider": "Groq (free tier)",
+  "cost_usd": 0,
+  "window_utc": [
+    "2026-12-14T17:08:03.348035+00:00",
+    "2026-12-18T11:13:22.624292+00:00"
+  ],
+  "totals": {
+    "calls": 640,
+    "prompt_tokens": 1506363,
+    "completion_tokens": 104622
+  },
+  "seats": {
+    "lead": {
+      "models": {
+        "openai/gpt-oss-120b": {
+          "calls": 119,
+          "prompt_tokens": 251598,
+          "completion_tokens": 50054
+        }
+      },
+      "calls": 119,
+      "prompt_tokens": 251598,
+      "completion_tokens": 50054
+    },
+    "builder-core": {
+      "models": {
+        "qwen/qwen3.8-27b": {
+          "calls": 413,
+          "prompt_tokens": 1043808,
+          "completion_tokens": 37751
+        },
+        "openai/gpt-oss-20b": {
+          "calls": 104,
+          "prompt_tokens": 201670,
+          "completion_tokens": 16438
+        }
+      },
+      "calls": 517,
+      "prompt_tokens": 1245478,
+      "completion_tokens": 54189
+    },
+    "tester": {
+      "models": {
+        "openai/gpt-oss-20b": {
+          "calls": 4,
+          "prompt_tokens": 9287,
+          "completion_tokens": 379
+        }
+      },
+      "calls": 4,
+      "prompt_tokens": 9287,
+      "completion_tokens": 379
+    }
+  },
+  "notes": "Computed 2026-12-18 from the seat runner usage log (usage-kickoff.jsonl). Builder-surface and verifier recorded no completed calls in this window; tester recorded 4. Binding constraint measured: Groq free tier 100 requests/day per model pool."
+}

@@ -1,0 +1,9 @@
+{
+  "team": "alfitoms",
+  "track": "exposure",
+  "note": "Skeleton export 2026-12-18: full BAND room message export pending swap before deadline; live run19 room continues untouched.",
+  "live_room_id": "8e8e99ce-cc4a-4847-b36a-a542d8870cf8",
+  "messages_observed": 20,
+  "last_message_utc": "2026-12-18T11:56:56Z",
+  "stage1_source": "run14 archive result-dev14"
+}
